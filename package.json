@@ -1,0 +1,10 @@
+{
+  "name": "nexus-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXUS AI - personal AI workspace with OpenAI and local chat history",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "express": "^4.21.2", "dotenv": "^16.4.7" }
+}
